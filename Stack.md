@@ -1,4 +1,4 @@
-# Introduction to stack
+# Introduction to stack implementation with python language
 
 Function associated with stack 
 * push()

@@ -10,11 +10,11 @@ implementation of stack by using
 2. Collection
 3. Queue
 
-> Stack is a linear data structure
-> it follows last in First(LIFO) order
-> Inset and remove has done at the end
-> push() is used for inserting an element in a stack
-> pop() is used to removal an element in a stack
+* Stack is a linear data structure
+*  it follows last in First(LIFO) order
+*  Inset and remove has done at the end
+*  push() is used for inserting an element in a stack
+*  pop() is used to removal an element in a stack
 
 
 
